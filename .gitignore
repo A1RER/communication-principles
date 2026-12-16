@@ -1,0 +1,11 @@
+# run_all writes to simulation/ or a new directory with a random name.
+# Keep only the source directory and publication files at repository root.
+/*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/matlab/
+
+# Only MATLAB source files belong in matlab/.
+/matlab/*
+!/matlab/*.m
